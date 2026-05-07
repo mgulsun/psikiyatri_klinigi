@@ -1,0 +1,19 @@
+# OneDrive ve Windows geçici dosyaları
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# OneDrive senkronizasyon işaretçileri
+.tmp.drivedownload/
+.tmp.driveupload/
+
+# Editör/IDE dosyaları
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
